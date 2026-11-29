@@ -55,6 +55,7 @@ Codes from the standard that have no entry yet are not listed.
 | [FreeIPA](technologies/freeipa.md) | `iam` | Assess | [freeipa.md](technologies/freeipa.md) | `directory` |   |
 | [Vaultwarden](technologies/vaultwarden.md) | `iam` | Assess | [vaultwarden.md](technologies/vaultwarden.md) | `passwords` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
 | [Zitadel](technologies/zitadel.md) | `iam` | Assess | [zitadel.md](technologies/zitadel.md) | `b2b` |   |
+| [OpenFGA](technologies/openfga.md) | `iam` | Assess | [openfga.md](technologies/openfga.md) |   |   |
 | [StrongDM](technologies/strongdm.md) | `iam` | Hold | [strongdm.md](technologies/strongdm.md) | `sso` |   |
 | [Teleport](technologies/teleport.md) | `iam` | Hold | [teleport.md](technologies/teleport.md) | `sso` |   |
 | [Open Policy Agent](technologies/opa.md) | `gov` | Adopt | [opa.md](technologies/opa.md) | `policy` |   |
