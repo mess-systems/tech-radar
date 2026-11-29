@@ -88,11 +88,17 @@ Codes from the standard that have no entry yet are not listed.
 | [NORA](technologies/nora.md) | `sdlc` | Adopt | [nora.md](technologies/nora.md) | `hub-cache` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
 | [SonarQube](technologies/sonarqube.md) | `sdlc` | Adopt | [sonarqube.md](technologies/sonarqube.md) | `scan` |   |
 | [Unleash](technologies/unleash.md) | `sdlc` | Adopt | [unleash.md](technologies/unleash.md) | `flags` |   |
+| [Backstage](technologies/backstage.md) | `sdlc` | Trial | [backstage.md](technologies/backstage.md) |   |   |
 | [Dev Containers](technologies/dev-containers.md) | `sdlc` | Trial | [dev-containers.md](technologies/dev-containers.md) | `endpoint`, `ci` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
 | [Jenkins](technologies/jenkins.md) | `sdlc` | Assess | [jenkins.md](technologies/jenkins.md) | `ci` |   |
 | [Actions Runner Controller](technologies/actions-runner-controller.md) | `sdlc` | Assess | [actions-runner-controller.md](technologies/actions-runner-controller.md) | `ci` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
 | [BuildKit](technologies/buildkit.md) | `sdlc` | Assess | [buildkit.md](technologies/buildkit.md) | `ci` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
 | [Attic](technologies/attic.md) | `sdlc` | Assess | [attic.md](technologies/attic.md) | `packages` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
+| [IDPBuilder](technologies/idpbuilder.md) | `sdlc` | Assess | [idpbuilder.md](technologies/idpbuilder.md) |   |   |
+| [OpenChoreo](technologies/openchoreo.md) | `sdlc` | Assess | [openchoreo.md](technologies/openchoreo.md) |   |   |
+| [Red Hat Developer Hub (community build)](technologies/redhat-developer-hub.md) | `sdlc` | Assess | [redhat-developer-hub.md](technologies/redhat-developer-hub.md) |   |   |
+| [Backstage only for a skills catalog](technologies/backstage-skills-catalog.md) | `sdlc` | Hold | [backstage-skills-catalog.md](technologies/backstage-skills-catalog.md) |   |   |
+| [Custom portal like Backstage](technologies/custom-portal-like-backstage.md) | `sdlc` | Hold | [custom-portal-like-backstage.md](technologies/custom-portal-like-backstage.md) |   |   |
 | [Alertmanager](technologies/alertmanager.md) | `obs` | Adopt | [alertmanager.md](technologies/alertmanager.md) | `alerts` |   |
 | [Grafana](technologies/grafana.md) | `obs` | Adopt | [grafana.md](technologies/grafana.md) | `dashboards` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
 | [Grafana Loki](technologies/loki.md) | `obs` | Adopt | [loki.md](technologies/loki.md) | `logs` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
