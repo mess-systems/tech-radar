@@ -65,6 +65,7 @@ Codes from the standard that have no entry yet are not listed.
 | [Suricata](technologies/suricata.md) | `sec` | Adopt | [suricata.md](technologies/suricata.md) | `ids` |   |
 | [Trivy](technologies/trivy.md) | `sec` | Adopt | [trivy.md](technologies/trivy.md) | `scan` |   |
 | [Wazuh](technologies/wazuh.md) | `sec` | Adopt | [wazuh.md](technologies/wazuh.md) | `endpoint`, `siem` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
+| [gitleaks](technologies/gitleaks.md) | `sec` | Trial | [gitleaks.md](technologies/gitleaks.md) | `scan` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [Cilium](technologies/cilium.md) | `net` | Adopt | [cilium.md](technologies/cilium.md) | `firewall` |   |
 | [Keenetic](technologies/keenetic.md) | `net` | Adopt | [keenetic.md](technologies/keenetic.md) | `firewall` |   |
 | [MikroTik](technologies/mikrotik.md) | `net` | Adopt | [mikrotik.md](technologies/mikrotik.md) | `firewall` |   |
@@ -90,6 +91,8 @@ Codes from the standard that have no entry yet are not listed.
 | [Unleash](technologies/unleash.md) | `sdlc` | Adopt | [unleash.md](technologies/unleash.md) | `flags` |   |
 | [Backstage](technologies/backstage.md) | `sdlc` | Trial | [backstage.md](technologies/backstage.md) |   |   |
 | [Dev Containers](technologies/dev-containers.md) | `sdlc` | Trial | [dev-containers.md](technologies/dev-containers.md) | `endpoint`, `ci` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
+| [Copier](technologies/copier.md) | `sdlc` | Trial | [copier.md](technologies/copier.md) | `delivery` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
+| [Renovate](technologies/renovate.md) | `sdlc` | Trial | [renovate.md](technologies/renovate.md) | `delivery` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [Jenkins](technologies/jenkins.md) | `sdlc` | Assess | [jenkins.md](technologies/jenkins.md) | `ci` |   |
 | [Actions Runner Controller](technologies/actions-runner-controller.md) | `sdlc` | Assess | [actions-runner-controller.md](technologies/actions-runner-controller.md) | `ci` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
 | [BuildKit](technologies/buildkit.md) | `sdlc` | Assess | [buildkit.md](technologies/buildkit.md) | `ci` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
@@ -113,6 +116,9 @@ Codes from the standard that have no entry yet are not listed.
 | [DeepEval](technologies/deepeval.md) | `adlc` | Adopt | [deepeval.md](technologies/deepeval.md) | `evals` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
 | [agentregistry](technologies/agentregistry.md) | `adlc` | Trial | [agentregistry.md](technologies/agentregistry.md) | `registry` |   |
 | [promptfoo](technologies/promptfoo.md) | `adlc` | Trial | [promptfoo.md](technologies/promptfoo.md) | `evals` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
+| [OpenSpec](technologies/openspec.md) | `adlc` | Trial | [openspec.md](technologies/openspec.md) | `delivery` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
+| [AGENTS.md](technologies/agents-md.md) | `adlc` | Trial | [agents-md.md](technologies/agents-md.md) | `skills` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
+| [Agent Skills](technologies/agent-skills.md) | `adlc` | Trial | [agent-skills.md](technologies/agent-skills.md) | `skills` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [agentevals](technologies/agentevals.md) | `adlc` | Assess | [agentevals.md](technologies/agentevals.md) | `evals` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
 | [agentgateway](technologies/agentgateway.md) | `ai` | Adopt | [agentgateway.md](technologies/agentgateway.md) | `gateway` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
 | [Langfuse](technologies/langfuse.md) | `ai` | Adopt | [langfuse.md](technologies/langfuse.md) | `llm-traces` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
