@@ -12,7 +12,7 @@ Open-source Kubernetes operator for PostgreSQL (Apache-2.0). Declares clusters a
 
 Default way to run [PostgreSQL](postgresql.md) on Kubernetes in the Enterprise Homelab and beyond: declarative clusters, continuous backup, and restore without a separate classical Barman host. Backup encryption at rest uses the object store's server-side options (`AES256`, `aws:kms`); client-side encryption before upload is not available in barman-cloud yet.
 
-Caveat: Barman Cloud cannot write directly to an object store bucket with object or bucket locks, including [Cloudflare R2](cloudflare-r2.md) bucket locks ([barman#1195](https://github.com/EnterpriseDB/barman/issues/1195), [barman#1253](https://github.com/EnterpriseDB/barman/issues/1253)). CloudNativePG writes to an unlocked bucket, and a separate system makes the protected copy (see the [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) blueprint).
+Caveat: Barman Cloud cannot write directly to a [Cloudflare R2](cloudflare-r2.md) bucket with a bucket lock ([barman#1195](https://github.com/EnterpriseDB/barman/issues/1195), [barman#1253](https://github.com/EnterpriseDB/barman/issues/1253)). CloudNativePG writes to an unlocked bucket, and a separate system makes the protected copy (see the [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) blueprint).
 
 ## Alternatives considered
 
