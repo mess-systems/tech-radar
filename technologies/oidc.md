@@ -27,7 +27,7 @@ SAML 2.0 covers browser sign-in but not the JWT-based machine flows the standard
 
 | Capabilities | Blueprints |
 |---|---|
-| [`sso`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | none yet |
+| [`sso`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 
 ## Review trigger
 

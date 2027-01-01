@@ -44,14 +44,14 @@ Codes from the standard that have no entry yet are not listed.
 | Technology | Category | Ring | Card | Capabilities | Blueprints |
 |---|---|---|---|---|---|
 | [ACME](technologies/acme.md) | `iam` | Adopt | [acme.md](technologies/acme.md) | `pki` |   |
-| [Keycloak](technologies/keycloak.md) | `iam` | Adopt | [keycloak.md](technologies/keycloak.md) | `sso` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
-| [OpenBao](technologies/openbao.md) | `iam` | Adopt | [openbao.md](technologies/openbao.md) | `secrets` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
-| [OpenID Connect](technologies/oidc.md) | `iam` | Adopt | [oidc.md](technologies/oidc.md) | `sso` |   |
+| [Keycloak](technologies/keycloak.md) | `iam` | Adopt | [keycloak.md](technologies/keycloak.md) | `sso` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [OpenBao](technologies/openbao.md) | `iam` | Adopt | [openbao.md](technologies/openbao.md) | `secrets` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [OpenID Connect](technologies/oidc.md) | `iam` | Adopt | [oidc.md](technologies/oidc.md) | `sso` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [SPIFFE](technologies/spiffe.md) | `iam` | Adopt | [spiffe.md](technologies/spiffe.md) | `spiffe` |   |
 | [WebAuthn](technologies/webauthn.md) | `iam` | Adopt | [webauthn.md](technologies/webauthn.md) | `sso` |   |
 | [Authentik](technologies/authentik.md) | `iam` | Trial | [authentik.md](technologies/authentik.md) | `sso` |   |
 | [Pomerium](technologies/pomerium.md) | `iam` | Trial | [pomerium.md](technologies/pomerium.md) | `sso` |   |
-| [SPIRE](technologies/spire.md) | `iam` | Trial | [spire.md](technologies/spire.md) | `endpoint`, `spiffe` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
+| [SPIRE](technologies/spire.md) | `iam` | Trial | [spire.md](technologies/spire.md) | `endpoint`, `spiffe` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [FreeIPA](technologies/freeipa.md) | `iam` | Assess | [freeipa.md](technologies/freeipa.md) | `directory` |   |
 | [Vaultwarden](technologies/vaultwarden.md) | `iam` | Assess | [vaultwarden.md](technologies/vaultwarden.md) | `passwords` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
 | [Zitadel](technologies/zitadel.md) | `iam` | Assess | [zitadel.md](technologies/zitadel.md) | `b2b` |   |
@@ -64,7 +64,7 @@ Codes from the standard that have no entry yet are not listed.
 | [Opengrep](technologies/opengrep.md) | `sec` | Adopt | [opengrep.md](technologies/opengrep.md) | `scan` |   |
 | [Suricata](technologies/suricata.md) | `sec` | Adopt | [suricata.md](technologies/suricata.md) | `ids` |   |
 | [Trivy](technologies/trivy.md) | `sec` | Adopt | [trivy.md](technologies/trivy.md) | `scan` |   |
-| [Wazuh](technologies/wazuh.md) | `sec` | Adopt | [wazuh.md](technologies/wazuh.md) | `endpoint`, `siem` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
+| [Wazuh](technologies/wazuh.md) | `sec` | Adopt | [wazuh.md](technologies/wazuh.md) | `endpoint`, `siem` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [gitleaks](technologies/gitleaks.md) | `sec` | Trial | [gitleaks.md](technologies/gitleaks.md) | `scan` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [Cilium](technologies/cilium.md) | `net` | Adopt | [cilium.md](technologies/cilium.md) | `firewall` |   |
 | [Keenetic](technologies/keenetic.md) | `net` | Adopt | [keenetic.md](technologies/keenetic.md) | `firewall` |   |
@@ -73,15 +73,19 @@ Codes from the standard that have no entry yet are not listed.
 | [nftables](technologies/nftables.md) | `net` | Adopt | [nftables.md](technologies/nftables.md) | `firewall` | [`net-mesh`](https://github.com/mess-systems/blueprints/tree/main/net-mesh), [`data-sql-access`](https://github.com/mess-systems/blueprints/tree/main/data-sql-access) |
 | [Traefik](technologies/traefik.md) | `net` | Adopt | [traefik.md](technologies/traefik.md) | `ingress` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
 | [WireGuard](technologies/wireguard.md) | `net` | Adopt | [wireguard.md](technologies/wireguard.md) | `mesh` | [`net-mesh`](https://github.com/mess-systems/blueprints/tree/main/net-mesh), [`data-sql-access`](https://github.com/mess-systems/blueprints/tree/main/data-sql-access) |
-| [Ansible](technologies/ansible.md) | `infra` | Adopt | [ansible.md](technologies/ansible.md) | cross-cutting (platform) | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
-| [CloudNativePG](technologies/cloudnative-pg.md) | `infra` | Adopt | [cloudnative-pg.md](technologies/cloudnative-pg.md) | `k8s`, `backup` |   |
-| [Kubernetes](technologies/kubernetes.md) | `infra` | Adopt | [kubernetes.md](technologies/kubernetes.md) | `k8s` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
+| [Ansible](technologies/ansible.md) | `infra` | Adopt | [ansible.md](technologies/ansible.md) | cross-cutting (platform) | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [Cloudflare R2](technologies/cloudflare-r2.md) | `infra` | Adopt | [cloudflare-r2.md](technologies/cloudflare-r2.md) | `backup`, `storage` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [CloudNativePG](technologies/cloudnative-pg.md) | `infra` | Adopt | [cloudnative-pg.md](technologies/cloudnative-pg.md) | `k8s`, `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [Kubernetes](technologies/kubernetes.md) | `infra` | Adopt | [kubernetes.md](technologies/kubernetes.md) | `k8s` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [OpenTofu](technologies/opentofu.md) | `infra` | Adopt | [opentofu.md](technologies/opentofu.md) | cross-cutting (platform) |   |
-| [Proxmox VE](technologies/proxmox-ve.md) | `infra` | Adopt | [proxmox-ve.md](technologies/proxmox-ve.md) | `compute` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
+| [Proxmox VE](technologies/proxmox-ve.md) | `infra` | Adopt | [proxmox-ve.md](technologies/proxmox-ve.md) | `compute` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [RustFS](technologies/rustfs.md) | `infra` | Adopt | [rustfs.md](technologies/rustfs.md) | `storage` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
+| [SMB 3](technologies/smb.md) | `infra` | Adopt | [smb.md](technologies/smb.md) | `backup`, `storage` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [Zstandard](technologies/zstd.md) | `infra` | Adopt | [zstd.md](technologies/zstd.md) | `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [kubernetes-mcp-server](technologies/kubernetes-mcp-server.md) | `infra` | Trial | [kubernetes-mcp-server.md](technologies/kubernetes-mcp-server.md) | `k8s` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
-| [Restic](technologies/restic.md) | `infra` | Trial | [restic.md](technologies/restic.md) | `backup` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
+| [Restic](technologies/restic.md) | `infra` | Trial | [restic.md](technologies/restic.md) | `backup` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [kind and k3s](technologies/k3s.md) | `infra` | Assess | [k3s.md](technologies/k3s.md) | `k8s` |   |
+| [Proxmox Backup Server](technologies/proxmox-backup-server.md) | `infra` | Assess | [proxmox-backup-server.md](technologies/proxmox-backup-server.md) | `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Kata Containers](technologies/kata-containers.md) | `infra` | Assess | [kata-containers.md](technologies/kata-containers.md) | `k8s` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
 | [Argo CD](technologies/argo-cd.md) | `sdlc` | Adopt | [argo-cd.md](technologies/argo-cd.md) | `gitops` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
 | [Forgejo](technologies/forgejo.md) | `sdlc` | Adopt | [forgejo.md](technologies/forgejo.md) | `git` |   |
@@ -102,13 +106,13 @@ Codes from the standard that have no entry yet are not listed.
 | [Red Hat Developer Hub (community build)](technologies/redhat-developer-hub.md) | `sdlc` | Assess | [redhat-developer-hub.md](technologies/redhat-developer-hub.md) |   |   |
 | [Backstage only for a skills catalog](technologies/backstage-skills-catalog.md) | `sdlc` | Hold | [backstage-skills-catalog.md](technologies/backstage-skills-catalog.md) |   |   |
 | [Custom portal like Backstage](technologies/custom-portal-like-backstage.md) | `sdlc` | Hold | [custom-portal-like-backstage.md](technologies/custom-portal-like-backstage.md) |   |   |
-| [Alertmanager](technologies/alertmanager.md) | `obs` | Adopt | [alertmanager.md](technologies/alertmanager.md) | `alerts` |   |
+| [Alertmanager](technologies/alertmanager.md) | `obs` | Adopt | [alertmanager.md](technologies/alertmanager.md) | `alerts` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Grafana](technologies/grafana.md) | `obs` | Adopt | [grafana.md](technologies/grafana.md) | `dashboards` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
-| [Grafana Loki](technologies/loki.md) | `obs` | Adopt | [loki.md](technologies/loki.md) | `logs` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
+| [Grafana Loki](technologies/loki.md) | `obs` | Adopt | [loki.md](technologies/loki.md) | `logs` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Grafana Tempo](technologies/tempo.md) | `obs` | Adopt | [tempo.md](technologies/tempo.md) | `traces` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
 | [OpenLLMetry](technologies/openllmetry.md) | `obs` | Adopt | [openllmetry.md](technologies/openllmetry.md) | `llm-traces` |   |
 | [OpenTelemetry](technologies/opentelemetry.md) | `obs` | Adopt | [opentelemetry.md](technologies/opentelemetry.md) | cross-cutting (platform) |   |
-| [Prometheus](technologies/prometheus.md) | `obs` | Adopt | [prometheus.md](technologies/prometheus.md) | `metrics` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
+| [Prometheus](technologies/prometheus.md) | `obs` | Adopt | [prometheus.md](technologies/prometheus.md) | `metrics` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [mcp-grafana](technologies/mcp-grafana.md) | `obs` | Trial | [mcp-grafana.md](technologies/mcp-grafana.md) | `dashboards` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
 | [Telegraf](technologies/telegraf.md) | `obs` | Trial | [telegraf.md](technologies/telegraf.md) | `metrics` |   |
 | [Zabbix](technologies/zabbix.md) | `obs` | Assess | [zabbix.md](technologies/zabbix.md) | `alerts` |   |
@@ -148,8 +152,8 @@ Codes from the standard that have no entry yet are not listed.
 | [DuckDB](technologies/duckdb.md) | `data` | Adopt | [duckdb.md](technologies/duckdb.md) | `sql` |   |
 | [MarkItDown](technologies/markitdown.md) | `data` | Adopt | [markitdown.md](technologies/markitdown.md) | `convert` |   |
 | [OpenMetadata](technologies/openmetadata.md) | `data` | Adopt | [openmetadata.md](technologies/openmetadata.md) | `data-catalog` |   |
-| [PostgreSQL](technologies/postgresql.md) | `data` | Adopt | [postgresql.md](technologies/postgresql.md) | cross-cutting (platform) |   |
-| [S3 API](technologies/s3.md) | `data` | Adopt | [s3.md](technologies/s3.md) | `objects` |   |
+| [PostgreSQL](technologies/postgresql.md) | `data` | Adopt | [postgresql.md](technologies/postgresql.md) | cross-cutting (platform) | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [S3 API](technologies/s3.md) | `data` | Adopt | [s3.md](technologies/s3.md) | `objects` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Temporal](technologies/temporal.md) | `data` | Adopt | [temporal.md](technologies/temporal.md) | `orchestrate` |   |
 | [Cube](technologies/cube.md) | `data` | Trial | [cube.md](technologies/cube.md) | `semantic` | [`semantic-layer-cube`](https://github.com/mess-systems/blueprints/tree/main/semantic-layer-cube) |
 | [DataGrip](technologies/datagrip.md) | `data` | Assess | [datagrip.md](technologies/datagrip.md) | `sql` | [`data-sql-access`](https://github.com/mess-systems/blueprints/tree/main/data-sql-access) |
