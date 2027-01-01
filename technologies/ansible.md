@@ -24,7 +24,7 @@ Other configuration management tools. Chosen because the standard already fixes 
 
 | Capabilities | Blueprints |
 |---|---|
-| cross-cutting (platform) | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
+| cross-cutting (platform) | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 
 ## Review trigger
 

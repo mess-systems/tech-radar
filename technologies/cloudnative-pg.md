@@ -26,7 +26,7 @@ A classical Barman server beside the cluster; vendor-managed PostgreSQL; other K
 
 | Capabilities | Blueprints |
 |---|---|
-| `k8s`, `backup` | none yet |
+| `k8s`, `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 
 ## Review trigger
 
