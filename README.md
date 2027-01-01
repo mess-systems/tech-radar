@@ -86,6 +86,7 @@ Codes from the standard that have no entry yet are not listed.
 | [Restic](technologies/restic.md) | `infra` | Trial | [restic.md](technologies/restic.md) | `backup` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [kind and k3s](technologies/k3s.md) | `infra` | Assess | [k3s.md](technologies/k3s.md) | `k8s` |   |
 | [Proxmox Backup Server](technologies/proxmox-backup-server.md) | `infra` | Assess | [proxmox-backup-server.md](technologies/proxmox-backup-server.md) | `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [Restic rest-server](technologies/restic-rest-server.md) | `infra` | Assess | [restic-rest-server.md](technologies/restic-rest-server.md) | `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Kata Containers](technologies/kata-containers.md) | `infra` | Assess | [kata-containers.md](technologies/kata-containers.md) | `k8s` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
 | [Argo CD](technologies/argo-cd.md) | `sdlc` | Adopt | [argo-cd.md](technologies/argo-cd.md) | `gitops` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
 | [Forgejo](technologies/forgejo.md) | `sdlc` | Adopt | [forgejo.md](technologies/forgejo.md) | `git` |   |
