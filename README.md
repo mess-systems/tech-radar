@@ -44,17 +44,24 @@ Codes from the standard that have no entry yet are not listed.
 | Technology | Category | Ring | Card | Capabilities | Blueprints |
 |---|---|---|---|---|---|
 | [ACME](technologies/acme.md) | `iam` | Adopt | [acme.md](technologies/acme.md) | `pki` |   |
-| [Keycloak](technologies/keycloak.md) | `iam` | Adopt | [keycloak.md](technologies/keycloak.md) | `sso` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
-| [OpenBao](technologies/openbao.md) | `iam` | Adopt | [openbao.md](technologies/openbao.md) | `secrets` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
-| [OpenID Connect](technologies/oidc.md) | `iam` | Adopt | [oidc.md](technologies/oidc.md) | `sso` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [Keycloak](technologies/keycloak.md) | `iam` | Adopt | [keycloak.md](technologies/keycloak.md) | `sso` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [OpenBao](technologies/openbao.md) | `iam` | Adopt | [openbao.md](technologies/openbao.md) | `secrets` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [OpenID Connect](technologies/oidc.md) | `iam` | Adopt | [oidc.md](technologies/oidc.md) | `sso` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [SPIFFE](technologies/spiffe.md) | `iam` | Adopt | [spiffe.md](technologies/spiffe.md) | `spiffe` |   |
-| [WebAuthn](technologies/webauthn.md) | `iam` | Adopt | [webauthn.md](technologies/webauthn.md) | `sso` |   |
-| [Authentik](technologies/authentik.md) | `iam` | Trial | [authentik.md](technologies/authentik.md) | `sso` |   |
+| [WebAuthn](technologies/webauthn.md) | `iam` | Adopt | [webauthn.md](technologies/webauthn.md) | `sso` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [OAuth 2.0](technologies/oauth-2.md) | `iam` | Adopt | [oauth-2.md](technologies/oauth-2.md) | `sso` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [JSON Web Token (JWT)](technologies/jwt.md) | `iam` | Adopt | [jwt.md](technologies/jwt.md) | `sso`, `gateway` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [Transport Layer Security (TLS)](technologies/tls.md) | `iam` | Adopt | [tls.md](technologies/tls.md) | `pki` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [Authentik](technologies/authentik.md) | `iam` | Trial | [authentik.md](technologies/authentik.md) | `sso` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [Pomerium](technologies/pomerium.md) | `iam` | Trial | [pomerium.md](technologies/pomerium.md) | `sso` |   |
 | [SPIRE](technologies/spire.md) | `iam` | Trial | [spire.md](technologies/spire.md) | `endpoint`, `spiffe` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [GitHub](technologies/github.md) | `iam` | Trial | [github.md](technologies/github.md) | `sso` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [FreeIPA](technologies/freeipa.md) | `iam` | Assess | [freeipa.md](technologies/freeipa.md) | `directory` |   |
 | [Vaultwarden](technologies/vaultwarden.md) | `iam` | Assess | [vaultwarden.md](technologies/vaultwarden.md) | `passwords` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
-| [Zitadel](technologies/zitadel.md) | `iam` | Assess | [zitadel.md](technologies/zitadel.md) | `b2b` |   |
+| [Zitadel](technologies/zitadel.md) | `iam` | Assess | [zitadel.md](technologies/zitadel.md) | `b2b` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [Cloudflare Turnstile](technologies/cloudflare-turnstile.md) | `iam` | Assess | [cloudflare-turnstile.md](technologies/cloudflare-turnstile.md) | `sso` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [Okta](technologies/okta.md) | `iam` | Assess | [okta.md](technologies/okta.md) | `b2b` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [Microsoft Entra ID](technologies/microsoft-entra-id.md) | `iam` | Assess | [microsoft-entra-id.md](technologies/microsoft-entra-id.md) | `b2b` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [StrongDM](technologies/strongdm.md) | `iam` | Hold | [strongdm.md](technologies/strongdm.md) | `sso` |   |
 | [Teleport](technologies/teleport.md) | `iam` | Hold | [teleport.md](technologies/teleport.md) | `sso` |   |
 | [Open Policy Agent](technologies/opa.md) | `gov` | Adopt | [opa.md](technologies/opa.md) | `policy` |   |
@@ -73,6 +80,7 @@ Codes from the standard that have no entry yet are not listed.
 | [nftables](technologies/nftables.md) | `net` | Adopt | [nftables.md](technologies/nftables.md) | `firewall` | [`net-mesh`](https://github.com/mess-systems/blueprints/tree/main/net-mesh), [`data-sql-access`](https://github.com/mess-systems/blueprints/tree/main/data-sql-access) |
 | [Traefik](technologies/traefik.md) | `net` | Adopt | [traefik.md](technologies/traefik.md) | `ingress` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
 | [WireGuard](technologies/wireguard.md) | `net` | Adopt | [wireguard.md](technologies/wireguard.md) | `mesh` | [`net-mesh`](https://github.com/mess-systems/blueprints/tree/main/net-mesh), [`data-sql-access`](https://github.com/mess-systems/blueprints/tree/main/data-sql-access) |
+| [Cloudflare](technologies/cloudflare.md) | `net` | Trial | [cloudflare.md](technologies/cloudflare.md) | `ingress` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [Ansible](technologies/ansible.md) | `infra` | Adopt | [ansible.md](technologies/ansible.md) | cross-cutting (platform) | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Cloudflare R2](technologies/cloudflare-r2.md) | `infra` | Adopt | [cloudflare-r2.md](technologies/cloudflare-r2.md) | `backup`, `storage` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [CloudNativePG](technologies/cloudnative-pg.md) | `infra` | Adopt | [cloudnative-pg.md](technologies/cloudnative-pg.md) | `k8s`, `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
@@ -88,12 +96,14 @@ Codes from the standard that have no entry yet are not listed.
 | [Proxmox Backup Server](technologies/proxmox-backup-server.md) | `infra` | Assess | [proxmox-backup-server.md](technologies/proxmox-backup-server.md) | `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Restic rest-server](technologies/restic-rest-server.md) | `infra` | Assess | [restic-rest-server.md](technologies/restic-rest-server.md) | `backup` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Kata Containers](technologies/kata-containers.md) | `infra` | Assess | [kata-containers.md](technologies/kata-containers.md) | `k8s` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
+| [Cloudflare Workers](technologies/cloudflare-workers.md) | `infra` | Assess | [cloudflare-workers.md](technologies/cloudflare-workers.md) | `compute` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [Argo CD](technologies/argo-cd.md) | `sdlc` | Adopt | [argo-cd.md](technologies/argo-cd.md) | `gitops` | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
 | [Forgejo](technologies/forgejo.md) | `sdlc` | Adopt | [forgejo.md](technologies/forgejo.md) | `git` |   |
 | [Harbor](technologies/harbor.md) | `sdlc` | Adopt | [harbor.md](technologies/harbor.md) | `oci` |   |
 | [NORA](technologies/nora.md) | `sdlc` | Adopt | [nora.md](technologies/nora.md) | `hub-cache` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
 | [SonarQube](technologies/sonarqube.md) | `sdlc` | Adopt | [sonarqube.md](technologies/sonarqube.md) | `scan` |   |
 | [Unleash](technologies/unleash.md) | `sdlc` | Adopt | [unleash.md](technologies/unleash.md) | `flags` |   |
+| [Git](technologies/git.md) | `sdlc` | Adopt | [git.md](technologies/git.md) | `git` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [Backstage](technologies/backstage.md) | `sdlc` | Trial | [backstage.md](technologies/backstage.md) |   |   |
 | [Dev Containers](technologies/dev-containers.md) | `sdlc` | Trial | [dev-containers.md](technologies/dev-containers.md) | `endpoint`, `ci` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
 | [Copier](technologies/copier.md) | `sdlc` | Trial | [copier.md](technologies/copier.md) | `delivery` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
@@ -125,21 +135,22 @@ Codes from the standard that have no entry yet are not listed.
 | [AGENTS.md](technologies/agents-md.md) | `adlc` | Trial | [agents-md.md](technologies/agents-md.md) | `skills` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [Agent Skills](technologies/agent-skills.md) | `adlc` | Trial | [agent-skills.md](technologies/agent-skills.md) | `skills` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [agentevals](technologies/agentevals.md) | `adlc` | Assess | [agentevals.md](technologies/agentevals.md) | `evals` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
-| [agentgateway](technologies/agentgateway.md) | `ai` | Adopt | [agentgateway.md](technologies/agentgateway.md) | `gateway` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
-| [Langfuse](technologies/langfuse.md) | `ai` | Adopt | [langfuse.md](technologies/langfuse.md) | `llm-traces` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
+| [agentgateway](technologies/agentgateway.md) | `ai` | Adopt | [agentgateway.md](technologies/agentgateway.md) | `gateway` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [Langfuse](technologies/langfuse.md) | `ai` | Adopt | [langfuse.md](technologies/langfuse.md) | `llm-traces` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [LangGraph](technologies/langgraph.md) | `ai` | Adopt | [langgraph.md](technologies/langgraph.md) | `inference` |   |
 | [LiveKit](technologies/livekit.md) | `ai` | Adopt | [livekit.md](technologies/livekit.md) | `stt` |   |
 | [Model Context Protocol](technologies/mcp.md) | `ai` | Adopt | [mcp.md](technologies/mcp.md) | cross-cutting (platform) | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly) |
 | [TinyFish](technologies/tinyfish.md) | `ai` | Adopt | [tinyfish.md](technologies/tinyfish.md) | `inference` |   |
 | [Unsloth](technologies/unsloth.md) | `ai` | Adopt | [unsloth.md](technologies/unsloth.md) | `inference` |   |
 | [vLLM](technologies/vllm.md) | `ai` | Adopt | [vllm.md](technologies/vllm.md) | `inference` |   |
-| [DeepSeek Harness](technologies/deepseek-harness.md) | `ai` | Trial | [deepseek-harness.md](technologies/deepseek-harness.md) | `inference` |   |
+| [DeepSeek Harness](technologies/deepseek-harness.md) | `ai` | Trial | [deepseek-harness.md](technologies/deepseek-harness.md) | `inference` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [kagent](technologies/kagent.md) | `ai` | Trial | [kagent.md](technologies/kagent.md) | `inference` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
 | [Langflow](technologies/langflow.md) | `ai` | Trial | [langflow.md](technologies/langflow.md) | `inference` |   |
 | [Laya](technologies/laya.md) | `ai` | Trial | [laya.md](technologies/laya.md) | `guard` |   |
 | [agentdesktop](technologies/agentdesktop.md) | `ai` | Trial | [agentdesktop.md](technologies/agentdesktop.md) | `endpoint` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
 | [LibreChat](technologies/librechat.md) | `ai` | Trial | [librechat.md](technologies/librechat.md) | `assistant` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
 | [Onyx](technologies/onyx.md) | `ai` | Trial | [onyx.md](technologies/onyx.md) | `kb` |   |
+| [Mess Harness](technologies/mess-harness.md) | `ai` | Trial | [mess-harness.md](technologies/mess-harness.md) | `assistant` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [llama.cpp](technologies/llama-cpp.md) | `ai` | Assess | [llama-cpp.md](technologies/llama-cpp.md) | `inference` |   |
 | [Mem0](technologies/mem0.md) | `ai` | Assess | [mem0.md](technologies/mem0.md) | `kb` |   |
 | [LiteLLM](technologies/litellm.md) | `ai` | Hold | [litellm.md](technologies/litellm.md) | `gateway` |   |
@@ -153,13 +164,14 @@ Codes from the standard that have no entry yet are not listed.
 | [DuckDB](technologies/duckdb.md) | `data` | Adopt | [duckdb.md](technologies/duckdb.md) | `sql` |   |
 | [MarkItDown](technologies/markitdown.md) | `data` | Adopt | [markitdown.md](technologies/markitdown.md) | `convert` |   |
 | [OpenMetadata](technologies/openmetadata.md) | `data` | Adopt | [openmetadata.md](technologies/openmetadata.md) | `data-catalog` |   |
-| [PostgreSQL](technologies/postgresql.md) | `data` | Adopt | [postgresql.md](technologies/postgresql.md) | cross-cutting (platform) | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [PostgreSQL](technologies/postgresql.md) | `data` | Adopt | [postgresql.md](technologies/postgresql.md) | cross-cutting (platform) | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [S3 API](technologies/s3.md) | `data` | Adopt | [s3.md](technologies/s3.md) | `objects` | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
 | [Temporal](technologies/temporal.md) | `data` | Adopt | [temporal.md](technologies/temporal.md) | `orchestrate` |   |
 | [Cube](technologies/cube.md) | `data` | Trial | [cube.md](technologies/cube.md) | `semantic` | [`semantic-layer-cube`](https://github.com/mess-systems/blueprints/tree/main/semantic-layer-cube) |
 | [DataGrip](technologies/datagrip.md) | `data` | Assess | [datagrip.md](technologies/datagrip.md) | `sql` | [`data-sql-access`](https://github.com/mess-systems/blueprints/tree/main/data-sql-access) |
 | [Qdrant](technologies/qdrant.md) | `data` | Assess | [qdrant.md](technologies/qdrant.md) | `kb` |   |
 | [SurrealDB](technologies/surrealdb.md) | `data` | Assess | [surrealdb.md](technologies/surrealdb.md) | `docstore` |   |
+| [Cloudflare D1](technologies/cloudflare-d1.md) | `data` | Assess | [cloudflare-d1.md](technologies/cloudflare-d1.md) | `sql` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [DataHub](technologies/datahub.md) | `data` | Hold | [datahub.md](technologies/datahub.md) | `data-catalog` |   |
 | [Kestra](technologies/kestra.md) | `data` | Hold | [kestra.md](technologies/kestra.md) | `orchestrate` |   |
 | [n8n](technologies/n8n.md) | `data` | Hold | [n8n.md](technologies/n8n.md) | `orchestrate` |   |
