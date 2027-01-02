@@ -172,9 +172,13 @@ Codes from the standard that have no entry yet are not listed.
 | [Qdrant](technologies/qdrant.md) | `data` | Assess | [qdrant.md](technologies/qdrant.md) | `kb` |   |
 | [SurrealDB](technologies/surrealdb.md) | `data` | Assess | [surrealdb.md](technologies/surrealdb.md) | `docstore` |   |
 | [Cloudflare D1](technologies/cloudflare-d1.md) | `data` | Assess | [cloudflare-d1.md](technologies/cloudflare-d1.md) | `sql` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [DBOS Transact](technologies/dbos.md) | `data` | Assess | [dbos.md](technologies/dbos.md) | `orchestrate` |   |
 | [DataHub](technologies/datahub.md) | `data` | Hold | [datahub.md](technologies/datahub.md) | `data-catalog` |   |
 | [Kestra](technologies/kestra.md) | `data` | Hold | [kestra.md](technologies/kestra.md) | `orchestrate` |   |
 | [n8n](technologies/n8n.md) | `data` | Hold | [n8n.md](technologies/n8n.md) | `orchestrate` |   |
+| [Absurd](technologies/absurd.md) | `data` | Hold | [absurd.md](technologies/absurd.md) | `orchestrate` |   |
+| [Inngest](technologies/inngest.md) | `data` | Hold | [inngest.md](technologies/inngest.md) | `orchestrate` |   |
+| [Restate](technologies/restate.md) | `data` | Hold | [restate.md](technologies/restate.md) | `orchestrate` |   |
 | [GLPI](technologies/glpi.md) | `itsm` | Hold | [glpi.md](technologies/glpi.md) | `service-desk` |   |
 | [Matrix](technologies/matrix.md) | `collab` | Adopt | [matrix.md](technologies/matrix.md) | `chat` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
 | [Mattermost](technologies/mattermost.md) | `collab` | Trial | [mattermost.md](technologies/mattermost.md) | `chat` |   |
