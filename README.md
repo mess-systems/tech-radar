@@ -135,6 +135,8 @@ Codes from the standard that have no entry yet are not listed.
 | [AGENTS.md](technologies/agents-md.md) | `adlc` | Trial | [agents-md.md](technologies/agents-md.md) | `skills` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [Agent Skills](technologies/agent-skills.md) | `adlc` | Trial | [agent-skills.md](technologies/agent-skills.md) | `skills` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [agentevals](technologies/agentevals.md) | `adlc` | Assess | [agentevals.md](technologies/agentevals.md) | `evals` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
+| [SimPy](technologies/simpy.md) | `adlc` | Assess | [simpy.md](technologies/simpy.md) |   |   |
+| [Google OR-Tools](technologies/or-tools.md) | `adlc` | Assess | [or-tools.md](technologies/or-tools.md) | `delivery` |   |
 | [agentgateway](technologies/agentgateway.md) | `ai` | Adopt | [agentgateway.md](technologies/agentgateway.md) | `gateway` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint), [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [Langfuse](technologies/langfuse.md) | `ai` | Adopt | [langfuse.md](technologies/langfuse.md) | `llm-traces` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [LangGraph](technologies/langgraph.md) | `ai` | Adopt | [langgraph.md](technologies/langgraph.md) | `inference` |   |
@@ -172,6 +174,8 @@ Codes from the standard that have no entry yet are not listed.
 | [Qdrant](technologies/qdrant.md) | `data` | Assess | [qdrant.md](technologies/qdrant.md) | `kb` |   |
 | [SurrealDB](technologies/surrealdb.md) | `data` | Assess | [surrealdb.md](technologies/surrealdb.md) | `docstore` |   |
 | [Cloudflare D1](technologies/cloudflare-d1.md) | `data` | Assess | [cloudflare-d1.md](technologies/cloudflare-d1.md) | `sql` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [PM4Py](technologies/pm4py.md) | `data` | Assess | [pm4py.md](technologies/pm4py.md) |   |   |
+| [marimo](technologies/marimo.md) | `data` | Assess | [marimo.md](technologies/marimo.md) | `bi` |   |
 | [DataHub](technologies/datahub.md) | `data` | Hold | [datahub.md](technologies/datahub.md) | `data-catalog` |   |
 | [Kestra](technologies/kestra.md) | `data` | Hold | [kestra.md](technologies/kestra.md) | `orchestrate` |   |
 | [n8n](technologies/n8n.md) | `data` | Hold | [n8n.md](technologies/n8n.md) | `orchestrate` |   |
