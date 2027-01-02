@@ -108,6 +108,7 @@ Codes from the standard that have no entry yet are not listed.
 | [Dev Containers](technologies/dev-containers.md) | `sdlc` | Trial | [dev-containers.md](technologies/dev-containers.md) | `endpoint`, `ci` | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages) |
 | [Copier](technologies/copier.md) | `sdlc` | Trial | [copier.md](technologies/copier.md) | `delivery` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [Renovate](technologies/renovate.md) | `sdlc` | Trial | [renovate.md](technologies/renovate.md) | `delivery` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
+| [GitHub Actions](technologies/github-actions.md) | `sdlc` | Trial | [github-actions.md](technologies/github-actions.md) | `ci` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline), [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
 | [Jenkins](technologies/jenkins.md) | `sdlc` | Assess | [jenkins.md](technologies/jenkins.md) | `ci` |   |
 | [Actions Runner Controller](technologies/actions-runner-controller.md) | `sdlc` | Assess | [actions-runner-controller.md](technologies/actions-runner-controller.md) | `ci` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
 | [BuildKit](technologies/buildkit.md) | `sdlc` | Assess | [buildkit.md](technologies/buildkit.md) | `ci` | [`sdlc-ci-runners`](https://github.com/mess-systems/blueprints/tree/main/sdlc-ci-runners) |
@@ -134,6 +135,7 @@ Codes from the standard that have no entry yet are not listed.
 | [OpenSpec](technologies/openspec.md) | `adlc` | Trial | [openspec.md](technologies/openspec.md) | `delivery` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [AGENTS.md](technologies/agents-md.md) | `adlc` | Trial | [agents-md.md](technologies/agents-md.md) | `skills` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
 | [Agent Skills](technologies/agent-skills.md) | `adlc` | Trial | [agent-skills.md](technologies/agent-skills.md) | `skills` | [`adlc-app-pipeline`](https://github.com/mess-systems/blueprints/tree/main/adlc-app-pipeline) |
+| [skills-registry](technologies/skills-registry.md) | `adlc` | Trial | [skills-registry.md](technologies/skills-registry.md) | `skills`, `registry` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 | [agentevals](technologies/agentevals.md) | `adlc` | Assess | [agentevals.md](technologies/agentevals.md) | `evals` | [`adlc-agent-evals`](https://github.com/mess-systems/blueprints/tree/main/adlc-agent-evals) |
 | [SimPy](technologies/simpy.md) | `adlc` | Assess | [simpy.md](technologies/simpy.md) |   |   |
 | [Google OR-Tools](technologies/or-tools.md) | `adlc` | Assess | [or-tools.md](technologies/or-tools.md) | `delivery` |   |
@@ -153,6 +155,9 @@ Codes from the standard that have no entry yet are not listed.
 | [LibreChat](technologies/librechat.md) | `ai` | Trial | [librechat.md](technologies/librechat.md) | `assistant` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
 | [Onyx](technologies/onyx.md) | `ai` | Trial | [onyx.md](technologies/onyx.md) | `kb` |   |
 | [Mess Harness](technologies/mess-harness.md) | `ai` | Trial | [mess-harness.md](technologies/mess-harness.md) | `assistant` | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
+| [Hermes Agent](technologies/hermes-agent.md) | `ai` | Trial | [hermes-agent.md](technologies/hermes-agent.md) | `assistant` |  |
+| [Nano Banana 3](technologies/nano-banana-3.md) | `ai` | Trial | [nano-banana-3.md](technologies/nano-banana-3.md) | `inference` |  |
+| [OpenRouter](technologies/openrouter.md) | `ai` | Trial | [openrouter.md](technologies/openrouter.md) | `inference` |  |
 | [llama.cpp](technologies/llama-cpp.md) | `ai` | Assess | [llama-cpp.md](technologies/llama-cpp.md) | `inference` |   |
 | [Mem0](technologies/mem0.md) | `ai` | Assess | [mem0.md](technologies/mem0.md) | `kb` |   |
 | [LiteLLM](technologies/litellm.md) | `ai` | Hold | [litellm.md](technologies/litellm.md) | `gateway` |   |
@@ -185,7 +190,11 @@ Codes from the standard that have no entry yet are not listed.
 | [Restate](technologies/restate.md) | `data` | Hold | [restate.md](technologies/restate.md) | `orchestrate` |   |
 | [GLPI](technologies/glpi.md) | `itsm` | Hold | [glpi.md](technologies/glpi.md) | `service-desk` |   |
 | [Matrix](technologies/matrix.md) | `collab` | Adopt | [matrix.md](technologies/matrix.md) | `chat` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
+| [Mermaid](technologies/mermaid.md) | `collab` | Adopt | [mermaid.md](technologies/mermaid.md) | `docs` |  |
+| [IBM Plex](technologies/ibm-plex.md) | `collab` | Adopt | [ibm-plex.md](technologies/ibm-plex.md) | `docs` |  |
 | [Mattermost](technologies/mattermost.md) | `collab` | Trial | [mattermost.md](technologies/mattermost.md) | `chat` |   |
+| [D2](technologies/d2.md) | `collab` | Trial | [d2.md](technologies/d2.md) | `docs` |  |
+| [Figma](technologies/figma.md) | `collab` | Trial | [figma.md](technologies/figma.md) | `docs` |  |
 | [Docker](technologies/docker.md) | `device` | Adopt | [docker.md](technologies/docker.md) | `endpoint` |   |
 | [Kasm Workspaces](technologies/kasm-workspaces.md) | `device` | Adopt | [kasm-workspaces.md](technologies/kasm-workspaces.md) | `vdi` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
 | [RustDesk](technologies/rustdesk.md) | `device` | Adopt | [rustdesk.md](technologies/rustdesk.md) | `endpoint` | [`endpoint`](https://github.com/mess-systems/blueprints/tree/main/endpoint) |
