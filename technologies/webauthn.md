@@ -25,7 +25,7 @@ TOTP and push-based one-time codes are phishing-prone. Chosen because it is an o
 
 | Capabilities | Blueprints |
 |---|---|
-| [`sso`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | none yet |
+| [`sso`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 
 ## Review trigger
 

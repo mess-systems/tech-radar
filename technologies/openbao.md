@@ -28,7 +28,7 @@ HashiCorp Vault: same API and policy model, but no longer under an open-source l
 
 | Capabilities | Blueprints |
 |---|---|
-| [`secrets`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [`secrets`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | [`device-workstation-stages`](https://github.com/mess-systems/blueprints/tree/main/device-workstation-stages), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 
 ## Review trigger
 

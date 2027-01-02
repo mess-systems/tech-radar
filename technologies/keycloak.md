@@ -28,7 +28,7 @@ It carries the `sso` capability (`sso.iam.shared`) as the default identity provi
 
 | Capabilities | Blueprints |
 |---|---|
-| [`sso`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| [`sso`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | [`obs-mcp-readonly`](https://github.com/mess-systems/blueprints/tree/main/obs-mcp-readonly), [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 
 ## Review trigger
 

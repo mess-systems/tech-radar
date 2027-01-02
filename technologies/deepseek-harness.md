@@ -24,7 +24,7 @@ LangGraph (Adopt). Trial: developer preview with breaking changes.
 
 | Capabilities | Blueprints |
 |---|---|
-| [`inference`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | none yet |
+| [`inference`](https://github.com/mess-systems/naming-standard/blob/main/01-naming-conventions.md#43-capability-codes-unique-across-all-domains) | [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 
 ## Review trigger
 

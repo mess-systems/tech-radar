@@ -28,7 +28,7 @@ Other relational databases. Chosen because the standard already fixes its databa
 
 | Capabilities | Blueprints |
 |---|---|
-| cross-cutting (platform) | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup) |
+| cross-cutting (platform) | [`infra-backup`](https://github.com/mess-systems/blueprints/tree/main/infra-backup), [`b2c-ai-platform`](https://github.com/mess-systems/blueprints/tree/main/b2c-ai-platform) |
 
 ## Review trigger
 
